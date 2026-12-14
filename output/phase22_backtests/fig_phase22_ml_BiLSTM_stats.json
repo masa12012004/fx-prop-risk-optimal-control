@@ -1,0 +1,80 @@
+{
+  "policy": {
+    "trader": {
+      "Total return": "-36.7%",
+      "CAGR": "-8.72%",
+      "Ann. volatility": "51.12%",
+      "Sharpe (ann)": "0.07",
+      "Sortino (ann)": "0.12",
+      "Max drawdown": "-81.06%",
+      "Calmar": "-0.11",
+      "Worst day": "-5.00%",
+      "Best day": "28.60%",
+      "Days hitting -5% limit": "136 (10.8%)",
+      "Daily DD > 3%": "165 (13.1%)",
+      "Hit rate": "49.2%",
+      "Skew / Kurtosis": "2.34 / 14.1",
+      "Mean leverage": "2.91x",
+      "Max leverage": "10.00x",
+      "Time in market": "99.8%"
+    },
+    "challenge": {
+      "n": 87,
+      "p_pass": 0.4367816091954023,
+      "p_breach": 0.4827586206896552,
+      "mean_days": 14.35632183908046
+    }
+  },
+  "const3x": {
+    "trader": {
+      "Total return": "+162.2%",
+      "CAGR": "+21.24%",
+      "Ann. volatility": "47.79%",
+      "Sharpe (ann)": "0.64",
+      "Sortino (ann)": "1.12",
+      "Max drawdown": "-64.25%",
+      "Calmar": "0.33",
+      "Worst day": "-5.00%",
+      "Best day": "33.72%",
+      "Days hitting -5% limit": "115 (9.1%)",
+      "Daily DD > 3%": "177 (14.0%)",
+      "Hit rate": "51.9%",
+      "Skew / Kurtosis": "1.43 / 12.9",
+      "Mean leverage": "3.00x",
+      "Max leverage": "3.00x",
+      "Time in market": "100.0%"
+    },
+    "challenge": {
+      "n": 184,
+      "p_pass": 0.2826086956521739,
+      "p_breach": 0.6467391304347826,
+      "mean_days": 6.836956521739131
+    }
+  },
+  "onex": {
+    "trader": {
+      "Total return": "+63.5%",
+      "CAGR": "+10.33%",
+      "Ann. volatility": "16.68%",
+      "Sharpe (ann)": "0.67",
+      "Sortino (ann)": "0.98",
+      "Max drawdown": "-22.05%",
+      "Calmar": "0.47",
+      "Worst day": "-5.00%",
+      "Best day": "11.24%",
+      "Days hitting -5% limit": "2 (0.2%)",
+      "Daily DD > 3%": "10 (0.8%)",
+      "Hit rate": "52.5%",
+      "Skew / Kurtosis": "0.78 / 12.3",
+      "Mean leverage": "1.00x",
+      "Max leverage": "1.00x",
+      "Time in market": "100.0%"
+    },
+    "challenge": {
+      "n": 62,
+      "p_pass": 0.0967741935483871,
+      "p_breach": 0.03225806451612903,
+      "mean_days": 20.016129032258064
+    }
+  }
+}

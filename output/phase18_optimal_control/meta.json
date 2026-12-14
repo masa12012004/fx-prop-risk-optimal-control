@@ -1,0 +1,43 @@
+{
+  "target": 0.08,
+  "daily_loss": 0.05,
+  "total_loss": 0.1,
+  "min_profit_days": 3,
+  "profit_day": 0.01,
+  "leverages": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    7.0,
+    10.0
+  ],
+  "eq_grid": [
+    0.9,
+    1.08,
+    0.0025
+  ],
+  "n_vol_states": 3,
+  "n_quantile_atoms": 41,
+  "policy_snapshots": {
+    "h21": {
+      "open_leverage_by_vol_state": [
+        4.0,
+        2.0,
+        1.0
+      ]
+    },
+    "h63": {
+      "open_leverage_by_vol_state": [
+        3.0,
+        2.0,
+        1.0
+      ]
+    }
+  },
+  "source": "Browne 1999 AAP 31:551-577; Angoshtari-Bayraktar-Young arXiv:1506.00166"
+}

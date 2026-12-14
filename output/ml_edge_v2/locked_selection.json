@@ -1,0 +1,126 @@
+{
+  "champion": "lstm",
+  "models": {
+    "ridge": {
+      "family": "ridge",
+      "variant": 0,
+      "threshold": 0.05,
+      "score": -1.0573505836782515,
+      "sharpe_2023": -0.0022468586752462903,
+      "sharpe_2024": -1.0573505836782515,
+      "trades_2023": 329,
+      "trades_2024": 201
+    },
+    "decision_tree": {
+      "family": "decision_tree",
+      "variant": 0,
+      "threshold": 0.05,
+      "score": -0.8039240301396923,
+      "sharpe_2023": -0.3633642032383387,
+      "sharpe_2024": -0.8039240301396923,
+      "trades_2023": 304,
+      "trades_2024": 97
+    },
+    "random_forest": {
+      "family": "random_forest",
+      "variant": 0,
+      "threshold": 0.05,
+      "score": -0.7115935880900085,
+      "sharpe_2023": 0.39463517922428715,
+      "sharpe_2024": -0.7115935880900085,
+      "trades_2023": 117,
+      "trades_2024": 62
+    },
+    "extra_trees": {
+      "family": "extra_trees",
+      "variant": 0,
+      "threshold": 0.05,
+      "score": -1000.0,
+      "sharpe_2023": -0.3782943966438447,
+      "sharpe_2024": -0.9807303712380392,
+      "trades_2023": 20,
+      "trades_2024": 2
+    },
+    "lightgbm": {
+      "family": "lightgbm",
+      "variant": 1,
+      "threshold": 0.15,
+      "score": -1.9108136961196496,
+      "sharpe_2023": -0.2638882016122554,
+      "sharpe_2024": -1.9108136961196496,
+      "trades_2023": 138,
+      "trades_2024": 59
+    },
+    "xgboost": {
+      "family": "xgboost",
+      "variant": 0,
+      "threshold": 0.05,
+      "score": -0.7043913251457717,
+      "sharpe_2023": 0.7522100322643124,
+      "sharpe_2024": -0.7043913251457717,
+      "trades_2023": 176,
+      "trades_2024": 50
+    },
+    "ann": {
+      "family": "ann",
+      "variant": 0,
+      "threshold": 0.05,
+      "score": -0.55611426948226,
+      "sharpe_2023": -0.16678773431041194,
+      "sharpe_2024": -0.55611426948226,
+      "trades_2023": 237,
+      "trades_2024": 208
+    },
+    "cnn": {
+      "family": "cnn",
+      "variant": 1,
+      "threshold": 0.3,
+      "score": -0.7604363626831151,
+      "sharpe_2023": -0.7604363626831151,
+      "sharpe_2024": -0.35929253970045566,
+      "trades_2023": 113,
+      "trades_2024": 56
+    },
+    "lstm": {
+      "family": "lstm",
+      "variant": 0,
+      "threshold": 0.05,
+      "score": -0.31957257132524625,
+      "sharpe_2023": -0.19425062430952203,
+      "sharpe_2024": -0.31957257132524625,
+      "trades_2023": 234,
+      "trades_2024": 284
+    },
+    "gru": {
+      "family": "gru",
+      "variant": 0,
+      "threshold": 0.05,
+      "score": -0.7285144645095639,
+      "sharpe_2023": -0.05253020235387331,
+      "sharpe_2024": -0.7285144645095639,
+      "trades_2023": 204,
+      "trades_2024": 290
+    },
+    "hybrid": {
+      "family": "hybrid",
+      "variant": null,
+      "threshold": 0.05,
+      "score": -1.1111207004328036
+    }
+  },
+  "thresholds": [
+    0.05,
+    0.15,
+    0.3
+  ],
+  "validation_years": [
+    2023,
+    2024
+  ],
+  "test_years": [
+    2025,
+    2026
+  ],
+  "seed": 20261104,
+  "code_sha256": "14a9349f279cab1a30bcf8239fdf830e8b50be8a6dbe2ef67d62a793c686f827"
+}

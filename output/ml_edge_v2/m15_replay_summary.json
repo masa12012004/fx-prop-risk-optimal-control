@@ -1,0 +1,29 @@
+{
+  "model": "lstm",
+  "selected_trades": 464,
+  "replayed_trades": 463,
+  "issues": [
+    {
+      "pair": "GBPAUD",
+      "issue": "missing_entry",
+      "entry_time": "2026-10-29 08:00:00"
+    }
+  ],
+  "annual": [
+    {
+      "year": 2025,
+      "trades": 353,
+      "h1_return_pct": -19.26783095486462,
+      "m15_return_pct": -19.37596349303679,
+      "changed_outcomes": 7
+    },
+    {
+      "year": 2026,
+      "trades": 110,
+      "h1_return_pct": 2.8282168954610825,
+      "m15_return_pct": 2.829553011500813,
+      "changed_outcomes": 1
+    }
+  ],
+  "limitation": "Fixed-signal bar replay, not historical bid/ask tick execution; no missing-data repair."
+}

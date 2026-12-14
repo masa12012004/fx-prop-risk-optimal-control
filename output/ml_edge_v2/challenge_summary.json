@@ -1,0 +1,9 @@
+{
+  "windows": 435,
+  "phase1_counts": {
+    "timeout": 435
+  },
+  "both_pass": 0,
+  "risk_pct": 0.5,
+  "warning": "overlapping approximate historical scenarios, not independent pass probabilities"
+}

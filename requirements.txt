@@ -1,0 +1,26 @@
+# Core numerics
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+statsmodels>=0.14
+
+# Machine learning
+scikit-learn>=1.3
+lightgbm>=4.0
+xgboost>=2.0
+torch>=2.0
+joblib>=1.3
+
+# Acceleration (dynamic-programming inner loops)
+numba>=0.58
+
+# Plotting
+matplotlib>=3.7
+
+# Data acquisition
+requests>=2.31
+yfinance>=0.2
+
+# Windows only — MetaTrader 5 terminal must be installed and running.
+# The fetch_mt5_*.py scripts need this; nothing else in the repo does.
+# MetaTrader5>=5.0.45 ; sys_platform == "win32"

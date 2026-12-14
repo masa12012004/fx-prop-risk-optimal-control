@@ -1,0 +1,12 @@
+{
+  "phase": 1,
+  "name": "data_audit_and_leakage_safe_targets",
+  "source_timeframes": ["1D", "4H"],
+  "targets": ["next_daily_ohlc", "next_day_six_4h_ohlc", "next_daily_direction", "next_daily_regime_1D", "next_day_majority_regime_4H"],
+  "alignment": "restrict daily samples to the common 1D/4H coverage window; require exactly six 4H bars per target day",
+  "default_input": "./input",
+  "default_output": "./input/phase1",
+  "pip_error_rule": "diagnostic only in phase 1; do not train on future errors",
+  "split_policy_for_future_modeling": {"train": 0.7, "test": 0.2, "validation": 0.1},
+  "artifacts": ["*_phase1_dataset.csv", "*_phase1_report.json", "phase1_summary.json", "phase1_README.md"]
+}

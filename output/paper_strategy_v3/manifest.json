@@ -1,0 +1,42 @@
+{
+  "input_hashes": {
+    "data\\M1\\EURUSD_M1.csv": "be735ccced83b5ce8d57e32ed53b151b422c7240c61e0841ce9d2c9e12dc99a5",
+    "data\\M1\\GBPUSD_M1.csv": "8fd69636ce6a9e7cdefe08faa1e585c0c999e92f84e692d2dd6ddffa78635bc4",
+    "data\\M1\\AUDUSD_M1.csv": "a9b98a7f7031568fde11f4cfd1c540a2151d4b5cd7cdb8be049145087652403f",
+    "data\\M1\\USDCAD_M1.csv": "7c17e5f636eb0ccbd40cd55eb21067da3d7ebc743cec7347bca7c02e8c9d2bce"
+  },
+  "source_sha256": "55ad4a31dcdf0ede91c35d779fccca5cf77863329d92c1bcba331c7093723f03",
+  "protocol_sha256": "8945ff035df0163496e53add83237c6246c24932602674c9cf79cb65ec29b722",
+  "candidates": 10426,
+  "unpriceable_paths": 19,
+  "features": [
+    "r01_close_sma",
+    "r02_sma_cross",
+    "r03_ema_cross",
+    "r04_dema_cross",
+    "r05_tema_close",
+    "r06_vortex",
+    "r07_rsi_thr",
+    "r08_stoch_thr",
+    "r09_kelt_pos",
+    "r10_boll_mid",
+    "r11_rsi_band",
+    "r12_stoch_band",
+    "r13_pctb_band",
+    "r14_boll_bands",
+    "r15_kelt_bands",
+    "r16_ichimoku",
+    "abs_tube",
+    "spread_pips",
+    "stop_pips",
+    "cost_r",
+    "hour",
+    "prior_range_pips",
+    "EURUSD",
+    "GBPUSD",
+    "AUDUSD",
+    "USDCAD"
+  ],
+  "ofi_available": false,
+  "replication": "disclosed Tube heuristic with paper-inspired GA/ANN and deterministic masks"
+}

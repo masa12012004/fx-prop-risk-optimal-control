@@ -1,0 +1,83 @@
+{
+  "comparator": "tube",
+  "validation": {
+    "tube": {
+      "trades": 133,
+      "return_pct": -8.024833633525855,
+      "gross_usd": -109.09918809302788,
+      "cost_usd": 292.1424935832649,
+      "sharpe": -6.31283722644136,
+      "profit_factor": 0.12997323469730718,
+      "realized_daily_dd_pct": -8.047648507925842,
+      "conservative_intraminute_dd_pct": -8.388848507925813,
+      "halted_overall": true,
+      "forced_exits": 7
+    },
+    "equal_rules": {
+      "trades": 138,
+      "return_pct": -8.075110042767465,
+      "gross_usd": -100.38602701077326,
+      "cost_usd": 303.36947512759997,
+      "sharpe": -7.085646572247659,
+      "profit_factor": 0.16729122122775034,
+      "realized_daily_dd_pct": -8.12312491716746,
+      "conservative_intraminute_dd_pct": -8.31552491716744,
+      "halted_overall": true,
+      "forced_exits": 2
+    },
+    "ga_rules": {
+      "trades": 142,
+      "return_pct": -7.9855145465681225,
+      "gross_usd": -87.3686932891908,
+      "cost_usd": 311.9070340392153,
+      "sharpe": -6.99072873777718,
+      "profit_factor": 0.17085657747527266,
+      "realized_daily_dd_pct": -8.033529420968135,
+      "conservative_intraminute_dd_pct": -8.23232942096809,
+      "halted_overall": true,
+      "forced_exits": 3
+    },
+    "ann_filter": {
+      "trades": 6,
+      "return_pct": -0.5306416602620029,
+      "gross_usd": -13.773509880725447,
+      "cost_usd": 12.758573132374696,
+      "sharpe": -4.84385872659227,
+      "profit_factor": 0.10211911317756397,
+      "realized_daily_dd_pct": -0.5306416602620083,
+      "conservative_intraminute_dd_pct": -0.5778602560874424,
+      "halted_overall": false,
+      "forced_exits": 0
+    },
+    "ga_ann": {
+      "trades": 3,
+      "return_pct": -0.1715354485688366,
+      "gross_usd": -1.5072949710130406,
+      "cost_usd": 7.069477457428787,
+      "sharpe": -3.0081675170238724,
+      "profit_factor": 0.26026330080571264,
+      "realized_daily_dd_pct": -0.17153544856884764,
+      "conservative_intraminute_dd_pct": -0.32398153002306573,
+      "halted_overall": false,
+      "forced_exits": 0
+    }
+  },
+  "ann_choice": {
+    "variant": 0,
+    "threshold": 0.0,
+    "score": -1000.0,
+    "trades": 6,
+    "return_pct": -0.5306416602620029,
+    "gross_usd": -13.773509880725447,
+    "cost_usd": 12.758573132374696,
+    "sharpe": -4.84385872659227,
+    "profit_factor": 0.10211911317756397,
+    "realized_daily_dd_pct": -0.5306416602620083,
+    "conservative_intraminute_dd_pct": -0.5778602560874424,
+    "halted_overall": false,
+    "forced_exits": 0
+  },
+  "live_ready": false,
+  "positive_validation": false,
+  "seed": 20261104
+}

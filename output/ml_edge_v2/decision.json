@@ -1,0 +1,11 @@
+{
+  "research_comparator": "lstm",
+  "approved_live_trading": false,
+  "validation_gate": false,
+  "positive_both_later_years": false,
+  "bootstrap_lower_positive": false,
+  "double_cost_positive": false,
+  "all_historical_screening_gates": false,
+  "prospective_validation": false,
+  "data_gaps": 16
+}

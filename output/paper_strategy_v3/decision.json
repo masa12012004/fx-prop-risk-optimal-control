@@ -1,0 +1,10 @@
+{
+  "comparator": "tube",
+  "live_ready": false,
+  "validation_positive": false,
+  "test_positive": false,
+  "double_cost_positive": false,
+  "bootstrap_lower_positive": false,
+  "true_ofi": false,
+  "exact_paper_replication": false
+}
